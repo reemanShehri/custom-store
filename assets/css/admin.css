@@ -1,0 +1,69 @@
+body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: #f5f6fa;
+}
+.admin-navbar {
+  background: #1F2A44;
+}
+.admin-navbar .nav-link {
+  color: rgba(255,255,255,.75);
+}
+.admin-navbar .nav-link.active,
+.admin-navbar .nav-link:hover {
+  color: #fff;
+}
+
+.stat-card {
+  border-radius: 14px;
+  padding: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.stat-card i {
+  font-size: 2rem;
+}
+.stat-card h4 { margin: 0; }
+.stat-card span { color: #555; font-size: .85rem; }
+
+.product-card img {
+  height: 180px;
+  object-fit: contain;
+  background: #f0f1f5;
+  padding: .5rem;
+}
+
+.color-chip, .size-chip {
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  padding: 4px 12px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: .85rem;
+  background: #fff;
+}
+.color-chip .swatch {
+  width: 16px; height: 16px;
+  border-radius: 50%;
+  display: inline-block;
+  border: 1px solid #ccc;
+}
+
+.order-card img { border-bottom: 1px solid #eee; }
+
+.status-pending { background:#f0ad4e !important; }
+.status-processing { background:#5bc0de !important; }
+.status-ready { background:#0d6efd !important; }
+.status-completed { background:#28a745 !important; }
+.status-cancelled { background:#dc3545 !important; }
+
+.img-preview-box {
+    max-width: 100%;
+    max-height: 220px;
+    object-fit: contain;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background: #f8f9fa;
+    padding: 6px;
+}
